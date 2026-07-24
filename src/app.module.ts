@@ -11,7 +11,7 @@ import { PizzazModule } from './modules/pizzaz/pizzaz.module.js';
     module: AppModule,
     server: {
         name: 'pizzaz-finder',
-        version: '1.0.0'
+        version: '1.0.1'
     },
     logging: {
         level: 'info'
